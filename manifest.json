@@ -1,0 +1,9 @@
+{
+  "name": "FOM 4.4.2 저온 고도계 보정 계산기",
+  "short_name": "FOM 보정계산기",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#00256C",
+  "theme_color": "#00256C",
+  "lang": "ko"
+}
